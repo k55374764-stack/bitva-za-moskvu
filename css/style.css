@@ -578,17 +578,17 @@ h1, h2, h3 {
 }
 
 
-.subtitle {
-    font-size: 1.4rem; /* Увеличиваем размер (стандартный был около 1rem) */
-    color: #EAE4D7; /* Оставляем кремовый цвет */
-    margin-top: 15px;
-    letter-spacing: 1px; /* Чуть увеличиваем расстояние между буквами */
-    font-weight: 500; /* Делаем текст чуть плотнее */
+.site-header p.subtitle {
+    font-size: 1.4rem !important; 
+    color: #EAE4D7 !important; 
+    margin-top: 15px !important;
+    letter-spacing: 1px !important; 
+    font-weight: 500 !important;
 }
 
 /* Для телефонов делаем поменьше, чтобы не занимало весь экран */
 @media (max-width: 768px) {
-    .subtitle {
-        font-size: 1.1rem;
+    .site-header p.subtitle {
+        font-size: 1.1rem !important;
     }
 }
