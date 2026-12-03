@@ -565,7 +565,6 @@ h1, h2, h3 {
 .main-title {
     font-size: 4rem !important; /* Очень крупный шрифт */
     color: #B59E7A !important; /* Бронзовый/золотистый цвет */
-    text-transform: uppercase; /* Делаем все буквы заглавными */
     letter-spacing: 3px; /* Расстояние между буквами для солидности */
     text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8); /* Тень для читаемости */
     margin-bottom: 10px;
