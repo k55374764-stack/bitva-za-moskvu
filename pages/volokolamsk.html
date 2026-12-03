@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волоколамск | Битва за Москву</title>
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Волоколамск</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>В период битвы за Москву Волоколамское направление было одним из ключевых. Оборону протяжённостью более 100 км держала 16-я армия генерала К. К. Рокоссовского, в состав которой входили 316-я стрелковая дивизия И. В. Панфилова, кавалерийский корпус Л. М. Доватора и другие части. Противник направил сюда 13 дивизий, включая семь танковых.</p>
+                <p>14 октября 1941 г. штаб армии прибыл в Волоколамск. С 16 октября начались упорные бои. Батальоны 1075-го полка панфиловской дивизии подбили 80 танков у Болычева - Игнаткова. Пять дней шла битва на рубеже Спасс - Рюховское, где уничтожили 59 танков и впервые применили «катюши». 28 октября враг овладел Волоколамском, но был вынужден приостановить наступление.</p>
+                <p>16 ноября гитлеровцы начали новое наступление. У разъезда Дубосеково 28 героев-панфиловцев во главе с политруком В. Г. Клочковым приняли удар 50 танков, уничтожили 18 из них и задержали продвижение врага на целый день. Все участники боя удостоены звания Героя Советского Союза. В этот же день массовый героизм проявили бойцы у Петелина, Мыканина и Строкова. 18 ноября погиб генерал И. В. Панфилов, 17 ноября дивизия стала 8-й гвардейской.</p>
+                <p>32 дня шла кровопролитная битва; врагу не удалось прорвать оборону. 5-6 декабря началось контрнаступление, и 20 декабря Волоколамск освободили. За время оккупации фашисты сожгли 126 пленных красноармейцев, убили 86 мирных жителей, разрушили предприятия и дома; убытки города составили 6,4 млн рублей, района - свыше 87 млн.</p>
+                <p>Партизаны Волоколамского и Осташевского районов уничтожили сотни оккупантов, взорвали мосты, склады и технику. Свыше 14 тысяч волоколамцев участвовали в войне, 7227 не вернулись. 14 человек удостоены звания Героя Советского Союза, 16 - кавалеры ордена Славы. В 1985 г. Волоколамск награждён орденом Отечественной войны I степени, а 25 марта 2010 г. удостоен звания «Город воинской славы».</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/volokolamsk_1.jpg">
+                        <figcaption>Обоз на заснеженной улице у разрушенных зданий</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/volokolamsk_2.jpg">
+                        <figcaption>Танки и люди на заснеженной площади</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/volokolamsk_3.jpg">
+                        <figcaption>Солдаты греются у костра возле грузовика</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/volokolamsk_4.jpg">
+                        <figcaption>Разрушенное здание и грузовик на заснеженной улице</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/volokolamsk_5.jpg">
+                        <figcaption>Грузовик с замаскированным травой капотом едет по дороге на фоне разрушенных зданий</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/volokolamsk_6.jpg">
+                        <figcaption>Разрушенное угловое здание с пустыми оконными проемами и грузовики на заснеженной улице разоренного города</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/volokolamsk_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Иван Панфилов</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/volokolamsk_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/volokolamsk_hero1_1.jpg" alt="1">
+                        <img src="../assets/volokolamsk_hero1_2.jpg" alt="2">
+                        <img src="../assets/volokolamsk_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Генерал-майор, командир 316-й стрелковой дивизии (ставшей 8-й гвардейской). Его дивизия в октябре–ноябре 1941 года приняла на себя главный удар немецкой 4-й танковой группы под Волоколамском и обескровила врага; сам генерал погиб 18 ноября у деревни Гусенево</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Василий Клочков</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/volokolamsk_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/volokolamsk_hero2_1.jpg" alt="1">
+                        <img src="../assets/volokolamsk_hero2_2.jpg" alt="2">
+                        <img src="../assets/volokolamsk_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Политрук 4-й роты 1075-го стрелкового полка. 16 ноября 1941 года у разъезда Дубосеково под Волоколамском бойцы его роты ценой жизни остановили прорыв 50 немецких танков. Имя Клочкова стало символом стойкости защитников Москвы</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Зоя Космодемьянская</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/volokolamsk_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/volokolamsk_hero3_1.jpg" alt="1">
+                        <img src="../assets/volokolamsk_hero3_2.jpg" alt="2">
+                        <img src="../assets/volokolamsk_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">В оккупированном Волоколамске действовала группа молодых подпольщиков, которые передавали разведданные и совершали диверсии; 8 из них были публично казнены фашистами в ноябре 1941 года. На этом же направлении (в соседнем Рузском районе) действовала и диверсионная группа Зои Космодемьянской</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Лев Михайлович Доватор</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/volokolamsk_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/volokolamsk_hero4_1.jpg" alt="1">
+                        <img src="../assets/volokolamsk_hero4_2.jpg" alt="2">
+                        <img src="../assets/volokolamsk_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Генерал-майор, командир 2-го гвардейского кавалерийского корпуса. Его казаки совершали дерзкие рейды по немецким тылам в Волоколамском районе, громили штабы и коммуникации противника в ноябре–декабре 1941 года (погиб 19 декабря у деревни Палашкино)</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe src="https://rutube.ru/play/embed/804109608862ee00fb43b80b2700d8d0/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта обороны Москвы | Битва за Москву</title>
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="main-title">Карта обороны Москвы</h1>
+        <p class="subtitle">Наведите курсор на город и нажмите, чтобы узнать его историю</p>
+
+        <!-- НАЧАЛО МЕНЮ -->
+        <div class="menu-container">
+            <button class="menu-btn" id="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="side-menu" id="side-menu">
+                <button class="close-btn" id="close-btn">&times;</button>
+                <h3>Навигация</h3>
+                <a href="index.html">Карта обороны</a>
+                <a href="pages/moscow.html">Москва</a>
+                <a href="pages/volokolamsk.html">Волоколамск</a>
+                <a href="pages/klin.html">Клин</a>
+                <a href="pages/dmitrov.html">Дмитров</a>
+                <a href="pages/istra.html">Истра</a>
+                <a href="pages/mozhaysk.html">Можайск</a>
+                <a href="pages/narofominsk.html">Наро-Фоминск</a>
+                <a href="pages/serpukhov.html">Серпухов</a>
+                <a href="pages/tula.html">Тула</a>
+            </nav>
+        </div>
+        <!-- КОНЕЦ МЕНЮ -->
+    </header>
+
+    <main class="map-wrapper">
+        <img src="assets/map.jpg" alt="Карта битвы за Москву" class="base-map">
+
+        <a href="pages/volokolamsk.html" class="map-dot" style="top: 36%; left: 21.5%;">
+            <span class="dot-name">Волоколамск</span>
+        </a>
+
+        <a href="pages/klin.html" class="map-dot" style="top: 27%; left: 34.5%;">
+            <span class="dot-name">Клин</span>
+        </a>
+
+        <a href="pages/dmitrov.html" class="map-dot" style="top: 25%; left: 44.5%;">
+            <span class="dot-name">Дмитров</span>
+        </a>
+
+        <a href="pages/istra.html" class="map-dot" style="top: 42%; left: 35.5%;">
+            <span class="dot-name">Истра</span>
+        </a>
+
+        <a href="pages/mozhaysk.html" class="map-dot" style="top: 54%; left: 24%;">
+            <span class="dot-name">Можайск</span>
+        </a>
+
+        <a href="pages/narofominsk.html" class="map-dot" style="top: 59%; left: 34%;">
+            <span class="dot-name">Наро-Фоминск</span>
+        </a>
+
+        <a href="pages/serpukhov.html" class="map-dot" style="top: 73.5%; left: 45%;">
+            <span class="dot-name">Серпухов</span>
+        </a>
+
+        <a href="pages/tula.html" class="map-dot" style="top: 90.5%; left: 44.5%;">
+            <span class="dot-name">Тула</span>
+        </a>
+        <a href="pages/moscow.html" class="map-dot moscow-dot" style="top: 50%; left: 45%;">
+            <span class="dot-name">Москва</span>
+        </a>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const sideMenu = document.getElementById('side-menu');
+        const closeBtn = document.getElementById('close-btn');
+
+        // Открытие/закрытие по кнопке с полосками
+        menuBtn.addEventListener('click', () => {
+        sideMenu.classList.toggle('active');
+        menuBtn.classList.toggle('active');
+        });
+
+        // Закрытие по крестику
+        closeBtn.addEventListener('click', () => {
+        sideMenu.classList.remove('active'); // Убираем класс active (меню уезжает)
+        menuBtn.classList.remove('active');  // Возвращаем полоски в исходное состояние
+        });
+    </script>
+</body>
+</html>

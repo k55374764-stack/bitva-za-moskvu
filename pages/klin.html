@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клин| Битва за Москву</title>
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Клин</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>В ноябре - декабре 1941 года Клин стал одним из главных узлов сопротивления на северо-западном направлении: город на Ленинградском шоссе открывал вермахту путь на Дмитров и Загорск для обхода Москвы с севера. 15-16 ноября 1941 года противник начал второе генеральное наступление на Москву; на клинском направлении удар наносили 3-я и 4-я танковые группы, имевшие подавляющее превосходство в танках, артиллерии и авиации. Город и подступы к нему защищали ослабленные в предыдущих боях части 30-й армии Д. Д. Лелюшенко и 16-й армии К. К. Рокоссовского. Несмотря на упорное сопротивление, 23-24 ноября немецкие войска ворвались в Клин; в течение трёх недель оккупации город сильно пострадал, а в окрестностях действовали партизанские отряды и диверсионные группы.</p>
+                <p>Упорная оборона на рубеже Клина и Солнечногорска позволила советскому командованию выиграть время, измотать ударные части противника и подтянуть резервы для Клинско-Солнечногорской наступательной операции. 6 декабря 1941 года войска правого крыла Западного фронта перешли в наступление: главный удар наносили 30-я армия с севера и 1-я ударная армия В. И. Кузнецова с востока. К 11-13 декабря советские части перерезали основные пути отхода и взяли клинскую группировку врага в полуокружение, а в ночь на 15 декабря начался решающий штурм. После ожесточённых уличных боёв днём 15 декабря 1941 года город был полностью освобождён.</p>
+                <p> В ходе боёв за Клин вермахт потерял более 13 тысяч солдат и офицеров убитыми и ранеными, а также свыше 120 танков. Освобождение города сорвало план обхода Москвы с севера. К началу 1942 года линия фронта была отброшена далеко на запад, за реки Лама и Руза, а сам Клин перестал быть прифронтовым городом и превратился в важный тыловой и госпитальный узел, откуда шло снабжение войск, продолжавших общее зимнее наступление Красной армии.</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/klin_1.jpg">
+                        <figcaption>Кладбище немецких солдат на фоне жилых домов зимой</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/klin_2.jpg">
+                        <figcaption>Разбитая техника на заснеженной площади</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/klin_3.jpg">
+                        <figcaption>Военная техника на фоне разрушенного здания</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/klin_4.jpg">
+                        <figcaption>Люди, везущие груз на санях по заснеженной дороге</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/klin_5.jpg">
+                        <figcaption>Люди среди обломков техники на заснеженной улице разрушенного Клина</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/klin_6.jpg">
+                        <figcaption>Люди осматривают разбитую технику на заснеженном поле</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/klin_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Дмитрий Лелюшенко</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/klin_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/klin_hero1_1.jpg" alt="1">
+                        <img src="../assets/klin_hero1_2.jpg" alt="2">
+                        <img src="../assets/klin_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Командующий 30-й армией, чьи части в ноябре 1941 года вели тяжелые оборонительные бои на подступах к Клину, а в декабре во взаимодействии с 1-й ударной армией окружили и разгромили клинскую группировку противника</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Борис Ерёмин</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/klin_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/klin_hero2_1.jpg" alt="1">
+                        <img src="../assets/klin_hero2_2.jpg" alt="2">
+                        <img src="../assets/klin_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Лётчик-истребитель, Герой Советского Союза. С осени 1941 года защищал небо над северными подступами к Москве, включая район Клина, совершая боевые вылеты на прикрытие наземных войск и перехват вражеской авиации</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Михаил Громов</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/klin_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/klin_hero3_1.jpg" alt="1">
+                        <img src="../assets/klin_hero3_2.jpg" alt="2">
+                        <img src="../assets/klin_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Легендарный советский лётчик, Герой Советского Союза. В декабре 1941 года вступил в командование 31-й смешанной авиационной дивизией на Калининском фронте, лётчики которой поддерживали наступление 30-й армии при освобождении Клина и громили отступающие колонны противника</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Геннадий Братчиков</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/klin_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/klin_hero4_1.jpg" alt="1">
+                        <img src="../assets/klin_hero4_2.jpg" alt="2">
+                        <img src="../assets/klin_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Майор военной разведки, Герой Советского Союза. До войны жил и работал в Клину, откуда ушёл на службу в Красную армию. Возглавлял разведывательную группу в глубоком тылу противника, добывая важнейшие данные о передвижениях немецких войск</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe width="805" height="405" src="https://rutube.ru/play/embed/67128914faee092459d8bf8c9b5f15cb/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>

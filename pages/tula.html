@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тула| Битва за Москву</title>
+        <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Тула</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>Тула приняла на себя удар 2-й танковой армии Вермахта под командованием Гейнца Гудериана, сорвав планы немецкого командования обойти Москву с юга и востока в ходе Тульской оборонительной операции (24 октября - 5 декабря 1941 года).</p>
+                <p>В конце октября 1941 года, прорвав оборону 50-й армии и продвигаясь от Орла на север, танки Гудериана попытались с ходу захватить город, но уперлись в подготовленные рубежи и не смогли взять Тулу штурмом. Город оказался в полуокружении и держался 43 дня, подвергаясь артиллерийским и миномётным обстрелам, авианалётам и танковым атакам, но удержал южные подступы к столице. Наряду с регулярными частями Красной Армии, включая подразделения 50-й армии, 108-ю танковую дивизию и 156-й полк НКВД, в обороне участвовали местные жители и Тульский рабочий полк.</p>
+                <p>Контрудары советских войск, в том числе 7 ноября, и стойкость обороны во время второго генерального наступления немцев с 18 ноября сорвали замысел обхода Москвы с южного направления. После оборонительных боёв в декабре 1941 года советские войска перешли в наступление в ходе Тульской наступательной операции, отбросив противника от города. За мужество и стойкость, проявленные защитниками города в годы Великой Отечественной войны, Туле 7 декабря 1976 года было присвоено звание «Город-герой».</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/tula_1.jpg">
+                        <figcaption>Пулеметный расчет в окопе на городской площади</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/tula_2.jpg">
+                        <figcaption>Заснеженная улица с баррикадами</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/tula_3.jpg">
+                        <figcaption>Инструктаж ополченцев на фоне домов</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/tula_4.jpg">
+                        <figcaption>Возведение баррикады на городской улице</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/tula_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Василий Жаворонков</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/tula_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/tula_hero1_1.jpg" alt="1">
+                        <img src="../assets/tula_hero1_2.jpg" alt="2">
+                        <img src="../assets/tula_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Первый секретарь Тульского обкома ВКП(б) и председатель городского комитета обороны Тулы. Осенью 1941 года организовал превращение города в неприступную крепость, создание Тульского рабочего полка и бесперебойный выпуск оружия для фронта</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Анатолий Горшков</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/tula_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/tula_hero2_1.jpg" alt="1">
+                        <img src="../assets/tula_hero2_2.jpg" alt="2">
+                        <img src="../assets/tula_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Капитан госбезопасности (позже генерал-майор, Герой Российской Федерации), командир легендарного Тульского рабочего полка. Его полк, сформированный из местных рабочих-добровольцев и бойцов истребительных батальонов, 30 октября 1941 года первым принял на себя удар танков Гудериана на южных окраинах Тулы</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Григорий Волнянский</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/tula_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/tula_hero3_1.jpg" alt="1">
+                        <img src="../assets/tula_hero3_2.jpg" alt="2">
+                        <img src="../assets/tula_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Лейтенант, командир огневого взвода 6-й батареи 732-го зенитно-артиллерийского полка. 30 октября 1941 года в районе Рогожинского посёлка расчёты под его командованием в упор расстреливали прорвавшиеся немецкие танки, подбив 14 боевых машин; сам командир погиб в этом бою</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Григорий Кравченко</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/tula_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/tula_hero4_1.jpg" alt="1">
+                        <img src="../assets/tula_hero4_2.jpg" alt="2">
+                        <img src="../assets/tula_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Генерал-лейтенант авиации, первый дважды Герой Советского Союза. Осенью 1941 года командовал 11-й смешанной авиационной дивизией на Брянском фронте и прикрывал небо над Тулой, совершая боевые вылеты на перехват вражеских бомбардировщиков и штурмовку танковых колонн</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe width="805" height="405" src="https://rutube.ru/play/embed/668094bed396e49d0fa0866864a438bc/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>

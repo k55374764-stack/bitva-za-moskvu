@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Можайск| Битва за Москву</title>
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Можайск</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>Можайск оказался на одном из главных направлений немецкого наступления по плану «Тайфун»: советские войска сдерживали врага на подступах с 12 октября 1941 года, 18 октября город был захвачен, а 20 января 1942 года освобождён в ходе контрнаступления.</p>
+                <p>Строительство Можайской линии обороны началось летом 1941 года; Можайский укрепрайон протяжённостью 107 км проходил в центре и пересекал Бородинское поле, однако к началу вражеского наступления линия была готова менее чем наполовину. На Можайском направлении оборону держала 5-я армия, включая 32-ю стрелковую дивизию полковника В. И. Полосухина, а против неё действовали части 40-го моторизованного корпуса - 10-я танковая дивизия и дивизия СС «Райх». Упорные бои на подступах к Можайску шли с 12 по 18 октября 1941 года: днём 18 октября немецкие танки прорвались к городу и вошли в центр, а к 18:00 Можайск был захвачен.</p>
+                <p>Несмотря на захват Можайска и вклинение на 20-75 км, к концу октября в ходе Можайско-Малоярославецкой операции (10-30 октября) советские войска остановили немецкие группировки и не дали им прорвать оборону на пути к Москве.</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/mozhaysk_1.jpg">
+                        <figcaption>Колонна бойцов в зимних маскировочных халатах на заснеженном поле</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/mozhaysk_2.jpg">
+                        <figcaption>Колонна немецких танков на поле</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/mozhaysk_3.jpg">
+                        <figcaption>Толпа людей с портретами на зимней площади</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/mozhaysk_4.jpg">
+                        <figcaption>Заснеженная городская площадь с церковью на заднем плане</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/mozhaysk_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Михаил Тихонов</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/mozhaysk_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/mozhaysk_hero1_1.jpg" alt="1">
+                        <img src="../assets/mozhaysk_hero1_2.jpg" alt="2">
+                        <img src="../assets/mozhaysk_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Полковник (позже генерал-лейтенант), командир 82-й мотострелковой дивизии 5-й армии. В январе 1942 года его части с боями прорвали оборону противника и первыми ворвались в Можайск, освободив город от трёхмесячной оккупации</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Виктор Полосухин</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/mozhaysk_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/mozhaysk_hero2_1.jpg" alt="1">
+                        <img src="../assets/mozhaysk_hero2_2.jpg" alt="2">
+                        <img src="../assets/mozhaysk_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Полковник, командир 32-й Краснознамённой стрелковой дивизии. В октябре 1941 года его дивизия шесть дней насмерть стояла на легендарном Бородинском поле под Можайском, сдерживая превосходящие танковые и моторизованные части врага. Погиб в феврале 1942 года, похоронен в центре Можайска</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Леонид Говоров</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/mozhaysk_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/mozhaysk_hero3_1.jpg" alt="1">
+                        <img src="../assets/mozhaysk_hero3_2.jpg" alt="2">
+                        <img src="../assets/mozhaysk_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Генерал-лейтенант артиллерии (будущий Маршал Советского Союза), командующий 5-й армией. Руководил обороной на Можайском направлении осенью 1941 года, а в январе 1942 года организовал стремительный штурм и освобождение Можайска</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Константин Алексеев</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/mozhaysk_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/mozhaysk_hero4_1.jpg" alt="1">
+                        <img src="../assets/mozhaysk_hero4_2.jpg" alt="2">
+                        <img src="../assets/mozhaysk_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Уроженец Можайского района, военный лётчик-истребитель, Герой Советского Союза. На фронте с первых дней войны: совершил более 500 боевых вылетов и прославил можайскую землю в воздушных сражениях 1941–1942 годов</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe width="805" height="405" src="https://rutube.ru/play/embed/9d82601dfb8d93c502a4bb236357c3d7/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>

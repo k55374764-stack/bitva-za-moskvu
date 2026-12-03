@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Москва| Битва за Москву</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Москва</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>Согласно плану немецкого командования, захват столицы СССР должен был стать финальным аккордом кампании. Однако город превратился в неприступную крепость. Жизнь в Москве продолжалась в условиях фактической осады: промышленные предприятия не останавливались ни на день, выпуская оружие и боеприпасы прямо под обстрелами. Московское метро стало гигантским бомбоубежищем, укрывавшим тысячи жителей во время авианалетов, а на подступах к городу и в самих районах возводились баррикады и противотанковые заграждения.</p>
+                <p>Одним из самых ярких и символичных событий обороны стала дата 7 ноября. Несмотря на то, что враг стоял в нескольких десятках километров от Кремля, на Красной площади прошел торжественный военный парад в честь годовщины Октябрьской революции. Его главная особенность заключалась в том, что войска шли по брусчатке не для демонстрации силы, а чтобы сразу после парада - прямо с площади - отправиться на передовую, в бой. Это событие имело колоссальный моральный эффект, показав всему миру и самим защитникам, что Москва не сдается.</p>
+                <p>Стойкость защитников города и массовый героизм простых людей привели к тому, что наступление вермахта захлебнулось. В тяжелейших боях под Москвой немецкая армия потерпела первое крупное поражение с начала Второй мировой войны. Именно здесь был развеян миф о ее непобедимости. Битва за столицу стала не просто оборонительной победой, а настоящим переломным моментом, положившим начало долгому и трудному пути к освобождению страны.</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/moscow_1.jpg">
+                        <figcaption>Марш немецкой пехотной колонны вермахта по грунтовой дороге Подмосковья </figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/moscow_2.jpg">
+                        <figcaption>Расчёт советской зенитной установки на крыше московского здания</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/moscow_3.jpg">
+                        <figcaption>Советские солдаты в шинелях и касках маршируют по Красной площади мимо кремлёвских башен и противотанковых ежей</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/moscow_4.jpg">
+                        <figcaption>Танки Т-34 идут по заснеженной Красной площади на фоне храма Василия Блаженного и кремлёвских башен</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/moscow_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Георгий Жуков</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/moscow_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/moscow_hero1_1.jpg" alt="1">
+                        <img src="../assets/moscow_hero1_2.jpg" alt="2">
+                        <img src="../assets/moscow_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Генерал армии (позже Маршал Советского Союза). С 10 октября 1941 года командовал Западным фронтом, сумел в критический момент стабилизировать оборону на ближних подступах к Москве, а 5–6 декабря 1941 года возглавил масштабное контрнаступление, отбросившее вермахт от столицы</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Виктор Талалихин</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/moscow_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/moscow_hero2_1.jpg" alt="1">
+                        <img src="../assets/moscow_hero2_2.jpg" alt="2">
+                        <img src="../assets/moscow_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Младший лейтенант, лётчик-истребитель 177-го истребительного авиаполка ПВО, Герой Советского Союза. В ночь на 7 августа 1941 года на подступах к Москве одним из первых в истории авиации совершил ночной воздушный таран, сбив немецкий бомбардировщик He-111. Погиб в воздушном бою под Подольском в октябре 1941 года</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Пётр Еремеев</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/moscow_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/moscow_hero3_1.jpg" alt="1">
+                        <img src="../assets/moscow_hero3_2.jpg" alt="2">
+                        <img src="../assets/moscow_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Старший лейтенант, лётчик-истребитель 27-го истребительного авиаполка ПВО, Герой Российской Федерации. В ночь на 29 июля 1941 года в небе Подмосковья совершил самый первый в Великой Отечественной войне ночной воздушный таран, уничтожив немецкий бомбардировщик Ju-88</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Екатерина Буданова</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/moscow_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/moscow_hero4_1.jpg" alt="1">
+                        <img src="../assets/moscow_hero4_2.jpg" alt="2">
+                        <img src="../assets/moscow_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Советская лётчица-истребитель, гвардии старший лейтенант, Герой Российской Федерации. С осени 1941 года в составе женского авиаполка защищала небо над Москвой и важными железнодорожными узлами, совершив десятки боевых вылетов</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe src="https://rutube.ru/play/embed/d64716b6cd664139651e7f55370c41ce/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>

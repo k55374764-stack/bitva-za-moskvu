@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Истра| Битва за Москву</title>
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <a href="../index.html" class="back-btn-top">← На карту</a>
+    </div>
+    <header class="site-header">
+        <h1>Истра</h1>
+        <p>Направление главного удара</p>
+    </header>
+
+    <main class="city-page">
+        <!-- 1. ТЕКСТ СЛЕВА, ФОТО СПРАВА -->
+        <div class="content-grid">
+            <section class="city-block">
+                <h2>Как город принял удар</h2>
+                <p>Истра стала одним из ключевых рубежей обороны на подступах к Москве осенью и зимой 1941 года: части 16-й армии под командованием К. К. Рокоссовского сдерживали здесь наступление немецких войск, после чего город оказался в оккупации и был освобождён уже 11 декабря 1941 года - одним из первых в Подмосковье.</p>
+                <p>Осенью 1941 года соединения 16-й армии вели тяжёлые оборонительные бои на волоколамском и истринском направлениях, в частности в районе Снегирей и Ленино на Волоколамском шоссе. Распространённый в сети миф утверждает, что подрыв плотины Истринского водохранилища вызвал «цунами», остановившее вермахт; однако по архивным данным подрыв сооружений гидроузла 25 ноября 1941 года не создал катастрофической волны и не остановил наступление - немецкое продвижение сдерживали стойкость и бои советских войск. В конце ноября 1941 года Истра была захвачена немецкими частями. Оккупация продлилась около двух недель; весь Истринский район был полностью освобождён 17 декабря 1941 года. За это время были сожжены тысячи домов, погибли сотни мирных жителей, сильно пострадал Ново-Иерусалимский монастырь.</p>
+                <p>После перехода советских войск в контрнаступление под Москвой 5 декабря 1941 года бои за Истринский узел развернулись с новой силой. Танкисты М. Е. Катукова прорвали оборону противника у Павловской Слободы, форсировали реку Истру и продвинулись в сторону Ново-Петровского. Утром 11 декабря 1941 года после массированной артиллерийской подготовки начался штурм самой Истры, и город был освобождён.</p>
+            </section>
+
+            <section class="city-block gallery-right">
+                <h2>Архивные фотографии</h2>
+                <div class="photo-gallery">
+                    <figure>
+                        <img src="../assets/istra_1.jpg">
+                        <figcaption>Разрушенные городские здания зимой</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/istra_2.jpg">
+                        <figcaption>Подбитый немецкий танк за противотанковыми ежами</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/istra_3.jpg">
+                        <figcaption>Испуганные мирные жители зимой</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../assets/istra_4.jpg">
+                        <figcaption>Два солдата в зимнем лесу</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <!-- 2. КАРТА БОЁВ ПО ЦЕНТРУ -->
+        <section class="city-block map-center-block">
+            <h2 style="text-align: center;">Карта боёв</h2>
+            <div class="map-image-container">
+                <img src="../assets/istra_map.jpg" alt="Карта боёв" class="zoomable">
+            </div>
+        </section>
+
+        <!-- 3. ГЕРОИ (КАРУСЕЛЬ) -->
+        <section class="city-block heroes-section">
+            <h2 style="text-align: center;">Герои обороны</h2>
+
+            <div class="heroes-grid">
+
+                <!-- Герой 1 -->
+                <div class="hero-card">
+                    <h3>Афанасий Белобородов</h3>
+                    <div class="hero-carousel" id="hero-1">
+                        <button class="arrow left" onclick="moveSlide('hero-1', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/istra_hero1_1.jpg" alt="Герой 1">
+                        <button class="arrow right" onclick="moveSlide('hero-1', 1)">&#10095;</button>
+                    </div>
+                    <!-- Сюда вписываем 4 фото для героя (они скроются, скрипт будет их показывать) -->
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/istra_hero1_1.jpg" alt="1">
+                        <img src="../assets/istra_hero1_2.jpg" alt="2">
+                        <img src="../assets/istra_hero1_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Командир 78-й стрелковой дивизии (ставшей 9-й гвардейской), чьи бойцы первыми ворвались в Истру в декабре 1941 года</p>
+                </div>
+
+                <!-- Герой 2 -->
+                <div class="hero-card">
+                    <h3>Тимофей Лаврищев</h3>
+                    <div class="hero-carousel" id="hero-2">
+                        <button class="arrow left" onclick="moveSlide('hero-2', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/istra_hero2_1.jpg" alt="Герой 2">
+                        <button class="arrow right" onclick="moveSlide('hero-2', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/istra_hero2_1.jpg" alt="1">
+                        <img src="../assets/istra_hero2_2.jpg" alt="2">
+                        <img src="../assets/istra_hero2_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Рядовой 365-го стрелкового полка, ценой жизни спасший переправу советских войск через Истринское водохранилище у деревни Никулино</p>
+                </div>
+
+                <!-- Герой 3 -->
+                <div class="hero-card">
+                    <h3>Константин Рокоссовский</h3>
+                    <div class="hero-carousel" id="hero-3">
+                        <button class="arrow left" onclick="moveSlide('hero-3', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/istra_hero3_1.jpg" alt="Герой 3">
+                        <button class="arrow right" onclick="moveSlide('hero-3', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/istra_hero3_1.jpg" alt="1">
+                        <img src="../assets/istra_hero3_2.jpg" alt="2">
+                        <img src="../assets/istra_hero3_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Командующий 16-й армией, руководивший обороной и последующим освобождением Истринского района</p>
+                </div>
+
+                <!-- Герой 4 -->
+                <div class="hero-card">
+                    <h3>Дмитрий Лавриненко</h3>
+                    <div class="hero-carousel" id="hero-4">
+                        <button class="arrow left" onclick="moveSlide('hero-4', -1)">&#10094;</button>
+                        <img class="hero-img" src="../assets/istra_hero4_1.jpg" alt="Герой 4">
+                        <button class="arrow right" onclick="moveSlide('hero-4', 1)">&#10095;</button>
+                    </div>
+                    <div class="hero-data" style="display:none;">
+                        <img src="../assets/istra_hero4_1.jpg" alt="1">
+                        <img src="../assets/istra_hero4_2.jpg" alt="2">
+                        <img src="../assets/istra_hero4_3.jpg" alt="3">
+                    </div>
+                    <p class="hero-caption">Самый результативный советский танковый ас, сдерживавший врага на Волоколамско-Истринском направлении</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. ВИДЕО ПО ЦЕНТРУ -->
+        <section class="city-block">
+            <h2 style="text-align: center;">Видеохроника</h2>
+            <div class="video-container" style="max-width: 800px; margin: 0 auto;">
+                <!-- Код видео из ВК или RUTUBE -->
+                <iframe width="805" height="405" src="https://rutube.ru/play/embed/9d6a95a62f242ae85dd594c496a602cb/" style="border: none;" allow="clipboard-write; autoplay" allowFullScreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <p>Конкурс «Страницы народного подвига. Битва за Москву»</p>
+
+            <div class="authors-box">
+                <p>
+                    <strong>Авторы проекта:</strong><br>
+                    Студентки группы 2ИСИП-225 <br>
+                    Мещерякова Кристина и Клянчина Таисия
+                </p>
+
+                <p>
+                    <strong>Руководитель:</strong><br>
+                    Мамцев Герман Эдуардович
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для фото -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script>
+        // --- Скрипт для увеличения (ФОТО + КАРТА) ---
+        // Ищем и фотографии в галерее, и карту
+        const imagesToZoom = document.querySelectorAll('.photo-gallery img, .zoomable');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeModalBtn = document.querySelector('.close-modal');
+
+        imagesToZoom.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src; // Берем ту картинку, на которую нажали
+        });
+        });
+
+        closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) { modal.style.display = 'none'; } });
+
+        // --- Скрипт для карусели героев ---
+        const carouselState = { 'hero-1': 0, 'hero-2': 0, 'hero-3': 0, 'hero-4': 0 };
+
+        function moveSlide(heroId, direction) {
+        const carousel = document.getElementById(heroId);
+        const mainImg = carousel.querySelector('.hero-img');
+        const dataContainer = carousel.nextElementSibling;
+        const images = dataContainer.querySelectorAll('img');
+
+        let newIndex = carouselState[heroId] + direction;
+        if (newIndex >= images.length) newIndex = 0;
+        if (newIndex < 0) newIndex = images.length - 1;
+
+        carouselState[heroId] = newIndex;
+        mainImg.src = images[newIndex].src;
+        }
+    </script>
+
+</body>
+</html>
